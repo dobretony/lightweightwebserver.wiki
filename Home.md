@@ -1,6 +1,6 @@
 # **Lightweight Web Server**
 
-1. Introduction
+## 1. Introduction
 
 This project is an Open Source implementation of a Web Server, conforming with the [HTTP 1.1 specification] https://tools.ietf.org/html/rfc2616).
 
@@ -8,7 +8,7 @@ The server is written in Java and has been done as an exercise. It is by no mean
 
 The server can respond to GET, HEAD and OPTIONS method requests and has a structure that permits expansion and scalability.
 
-2. Project Structure
+## 2. Project Structure
 
 The Web Server is structured as follows:
     
@@ -57,11 +57,11 @@ The core of the application is the LightweightWebServer class that listens for c
  
 Basically, when a request is received, the HTTP handler starts, creates a HTTPRequest object that holds all the header files, content and parameters sent in the request. Based on this object, the handler also creates a HTTPResponse that is sent back to the client.
  
- 3. Building the project
+## 3. Building the project
  
 In order to build this project, you will need to have Gradle installed on your machine. Once you pulled the source code, you can run `gradle build`. After the project is build, you can find the .jar in build/libs folder.
     
- 4. Using the server
+## 4. Using the server
  
 ### Windows
     
@@ -81,7 +81,7 @@ in order to start the server after it was built and:
     
 to stop the server.
  
- 5. Configuring the web server
+## 5. Configuring the web server
  
 The Web server accepts a range of configuration options that can be overwritten by modifying the  lightweightwebserver.config" file.
  
